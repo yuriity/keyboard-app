@@ -1,0 +1,62 @@
+<div class="keyboard-container">
+  <div class="row-container">
+    @for (keyCap of keys().R1; track keyCap.id) {
+    <div
+      class="key-cap"
+      [class]="keyCap.classes()"
+      [style.height.px]="keyHeight"
+      [style.width.px]="keyHeight * keyCap.unitWidth"
+    >
+      {{ keyCap.displayName() }}
+    </div>
+    }
+  </div>
+  <div class="row-container">
+    @for (keyCap of keys().R2; track keyCap.id) {
+    <div
+      class="key-cap"
+      [class]="keyCap.classes()"
+      [style.height.px]="keyHeight"
+      [style.width.px]="keyHeight * keyCap.unitWidth"
+    >
+      {{ keyCap.displayName() }}
+    </div>
+    }
+  </div>
+  <div class="row-container">
+    @for (keyCap of keys().R3; track keyCap.id) {
+    <div
+      class="key-cap"
+      [class]="keyCap.classes()"
+      [style.height.px]="keyHeight"
+      [style.width.px]="keyHeight * keyCap.unitWidth"
+    >
+      {{ keyCap.displayName() }}
+    </div>
+    }
+  </div>
+  <div class="row-container">
+    @for (keyCap of keys().R4; track keyCap.id) {
+    <div
+      class="key-cap"
+      [class]="keyCap.classes()"
+      [style.height.px]="keyHeight"
+      [style.width.px]="keyHeight * keyCap.unitWidth"
+    >
+      {{ keyCap.displayName() }}
+    </div>
+    }
+  </div>
+  <div class="row-container">
+    @for (keyCap of keys().R5; track keyCap.id) {
+    <div
+      class="key-cap"
+      [class]="keyCap.classes()"
+      [style.height.px]="keyHeight"
+      [style.width.px]="keyHeight * keyCap.unitWidth"
+    >
+      {{ keyCap.displayName() }}
+    </div>
+    }
+  </div>
+</div>

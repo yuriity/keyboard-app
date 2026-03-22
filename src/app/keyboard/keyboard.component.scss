@@ -1,0 +1,67 @@
+@mixin functional-key-caps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+@mixin key-caps {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+div.keyboard-container {
+  display: flex;
+  flex-direction: column;
+  padding: 0.25rem;
+  border: 2px solid #BDBDBD;
+  border-radius: 8px;
+
+  div.row-container {
+    display: flex;
+    flex-direction: row;
+
+    div.key-cap {
+      width: 50px;
+      border: 2px solid #BDBDBD;
+      border-radius: 8px;
+      margin: 2px;
+    }
+
+    div.general {
+      background-color: #ECEFF1;
+      @include functional-key-caps;
+    }
+    div.group1 {
+      background-color: #F0F4C3;
+      @include key-caps;
+    }
+    div.group2 {
+      background-color: #FFCCBC;
+      @include key-caps;
+    }
+    div.group3 {
+      background-color: #B3E5FC;
+      @include key-caps;
+    }
+    div.group4 {
+      background-color: #F8BBD0;
+      @include key-caps;
+    }
+    div.group5 {
+      background-color: #B2DFDB;
+      @include key-caps;
+    }
+    div.group6 {
+      background-color: #D1C4E9;
+      @include functional-key-caps;
+    }
+
+    div.active {
+      background-color: #FFFFFF;
+      font-weight: bold;
+    }
+  }
+}
