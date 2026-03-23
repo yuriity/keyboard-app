@@ -1,0 +1,13 @@
+:host {
+  display: block;
+  min-height: 100dvh;
+}
+
+.app-shell {
+  box-sizing: border-box;
+  display: grid;
+  min-height: 100dvh;
+  overflow: auto;
+  padding: 1rem;
+  place-items: center;
+}

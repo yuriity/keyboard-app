@@ -1,13 +1,10 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
 import { KeyboardComponent } from './keyboard/keyboard.component';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, KeyboardComponent],
+  imports: [KeyboardComponent],
   templateUrl: './app.html',
-  styles: [],
+  styleUrl: './app.scss',
 })
-export class App {
-  protected readonly title = signal('keyboard-app');
-}
+export class App {}
